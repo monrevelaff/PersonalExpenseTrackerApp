@@ -1,0 +1,7 @@
+This is a personal project for me to become a cloud solutions architect. 
+But, I need to start somewhere, hence I want to build my path around cloud architecture, and start with becoming a cloud engineer.
+So, I will learn the fundamentals of containers, such as Docker, also the automation CI/CD, as well as cloud services such as Amazon, for now.
+
+I will also enhance my Python programming skills, through back end implementation of the expense tracker.
+
+Oh, don't forget, I want to start using terminal more, especially Linux, and I'm going to start with Ubuntu, for beginners like me.
